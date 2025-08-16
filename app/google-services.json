@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "361879960746",
+    "project_id": "sakshi-habit-tracker",
+    "storage_bucket": "sakshi-habit-tracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:361879960746:android:0f5949e99b0b120fabe4d3",
+        "android_client_info": {
+          "package_name": "com.example.habittracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "361879960746-32ia5cpbj1se0j715ifjroq2lr846rr1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.habittracker",
+            "certificate_hash": "49454620b1c957a19cc063f942d6524a60c1ae20"
+          }
+        },
+        {
+          "client_id": "361879960746-0vpasb7tsslcg01isst0l1osecgest79.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaVreLHgcgM66uSTPFHD0XgtNSybcxWEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "361879960746-0vpasb7tsslcg01isst0l1osecgest79.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
